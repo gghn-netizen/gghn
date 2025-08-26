@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Массаж — Иван</title>
+  <style>
+    /* Простой стиль — не трогай, если не хочешь */
+    body { font-family: Arial, Helvetica, sans-serif; margin:0; color:#222; line-height:1.5; }
+    header { background: linear-gradient(90deg,#1e90ff20,#ffffff); padding:20px; text-align:center; }
+    .container { max-width:900px; margin:18px auto; padding:0 16px; }
+    h1 { margin:0 0 8px; font-size:28px; }
+    p.lead { margin:0 0 12px; color:#333; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+    .card { border:1px solid #eee; padding:14px; border-radius:8px; background:#fff; box-shadow: 0 1px 4px rgba(0,0,0,0.03);}
+    img.hero { width:100%; height:220px; object-fit:cover; border-radius:8px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:8px; text-decoration:none; border: none; background:#1e90ff; color:white; }
+    footer { text-align:center; color:#666; padding:18px 8px; font-size:14px; }
+    .price { font-weight:700; margin-top:8px; color:#1e90ff; }
+    @media (max-width:480px){ h1{font-size:22px} img.hero{height:160px} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Массаж от Ивана</h1>
+      <p class="lead">Расслабляющие и лечебные массажи в центре города — опытный мастер, индивидуальный подход.</p>
+      <a class="btn" href="tel:+491234567890">Позвонить прямо сейчас</a>
+      <a class="btn" href="#book" style="margin-left:8px;background:#2ecc71">Записаться онлайн</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section style="margin-top:18px;">
+      <img class="hero" src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1600&q=80&auto=format&fit=crop" alt="massage">
+    </section>
+
+    <section style="margin-top:18px;">
+      <h2>Услуги</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Расслабляющий массаж</h3>
+          <p>Подходит для снятия стресса и усталости. Мягкая техника, 60 минут.</p>
+          <div class="price">€40 — 60 мин</div>
+        </div>
+        <div class="card">
+          <h3>Лечебный массаж</h3>
+          <p>Для мышечной боли и восстановления после травм. Индивидуальная программа.</p>
+          <div class="price">€50 — 60 мин</div>
+        </div>
+        <div class="card">
+          <h3>Спортивный массаж</h3>
+          <p>Для спортсменов — подготовка и восстановление.</p>
+          <div class="price">€45 — 45 мин</div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:18px;">
+      <h2>О мастере</h2>
+      <div class="card">
+        <p>Привет — я Иван. Опыт более 5 лет, работаю с техникой лечебного и расслабляющего массажа. Индивидуальный подход к каждому клиенту.</p>
+      </div>
+    </section>
+
+    <section id="book" style="margin-top:18px;">
+      <h2>Контакты / Запись</h2>
+      <div class="grid">
+        <div class="card">
+          <p><strong>Телефон:</strong> <a href="tel:+491234567890">+49 123 456 7890</a></p>
+          <p><strong>Email:</strong> <a href="mailto:ivan@example.com">ivan@example.com</a></p>
+          <p><strong>Адрес:</strong> Musterstraße 1, Berlin</p>
+          <p><a class="btn" href="https://forms.gle/PLACEHOLDER" target="_blank">Записаться (онлайн-форма)</a></p>
+        </div>
+        <div class="card">
+          <p>Работаю ежедневно: 10:00 — 20:00</p>
+          <p>Оплата: наличные / карта</p>
+          <p>Нужен подарок? Предлагаю сертифкаты на сеанс.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Массаж — Иван. Тел: +49 123 456 7890
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
